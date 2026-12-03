@@ -1,0 +1,980 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="description" content="+97 mil arquivos STL prontos pra imprimir e vender: animes, desenhos, religião, mitologia, decoração e muito mais, pra qualquer impressora 3D.">
+<link rel="preconnect" href="https://fast.wistia.com" crossorigin>
+<title>VISION PRIME STL</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@700;800&family=Inter:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+/*
+VOICE: conversa de maker pra maker, direta, na língua de quem já perdeu filamento com impressão que falhou.
+IDEA: bancada de impressão 3D à noite: a impressora trabalhando, o rolo de filamento laranja e a peça saindo da mesa.
+PICTURE: cena desenhada (impressora 3D imprimindo um vaso, rolo de filamento, arquivo STL, peças prontas) na bancada.
+COLOUR and TYPE: azul-noite e grafite (molduras e marcas de impressora), azul elétrico, laranja-filamento, verde-limão só na compra. Poppins + Inter.
+LAYOUT: coluna de celular (até 520px); resultado cedo, preço mais perto, oferta com comparação forte.
+*/
+/* ===== TEMA: troque só aqui para mudar as cores da página inteira ===== */
+:root{color-scheme:dark;
+  --bg:#000000; /* fundo geral da página */
+  --card:#121216; /* cards, caixas, planos, perguntas */
+  --on:#FFFFFF; /* texto sobre cor forte (barra, faixas, fundo escuro, selos) */
+  --ink:#FFFFFF; /* texto principal */
+  --mut:#A1A1AA; /* texto secundário */
+  --mut2:#71717A; /* texto bem fraco (arraste pro lado) */
+  --line:#26262B; /* bordas finas */
+  --line2:#3F3F46; /* borda do botão do kit básico */
+  --tint:#0A0A0D; /* fundo das seções alternadas */
+  --acc:#1D6FFF; /* cor de destaque principal (barra, faixa do segredo, fundo da oferta, selos) */
+  --acc2:#4D8DFF; /* destaque mais claro */
+  --acc3:#1557D6; /* destaque mais escuro */
+  --acc-soft:#0A1633; /* fundo do destaque (bolinhas ✕, etiquetas) */
+  --acc-txt:#1D6FFF; /* destaque usado como TEXTO (títulos, etiquetas, cronômetro, ✕) */
+  --hi:#1D6FFF; /* realce azul (marca-texto, títulos nas seções escuras, borda do kit completo, ícones) */
+  --hi-soft:#0A1633; /* realce bem escuro */
+  --hi-light:#6FA3FF; /* realce claro (ícone dos bônus) */
+  --hi-light2:#B3CEFF; /* realce bem claro */
+  --hi-line:#1D6FFF; /* borda dos bônus */
+  --hi-bg:#0A1430; /* fundo das linhas de bônus na oferta */
+  --hi-rgb:29,111,255; /* realce em RGB (brilhos) */
+  --hi-shadow-rgb:29,111,255; /* brilho dos cards de bônus */
+  --dark:#0A0A0D; /* seções escuras (o que vem dentro, ponte, total, fechamento) */
+  --dark2:#050507; /* rodapé */
+  --dark-txt:#FFFFFF; /* texto na seção escura */
+  --dark-mut:#A1A1AA; /* texto fraco na seção escura */
+  --final-txt:#D4D4D8; /* texto do fechamento */
+  --final-mut:#A1A1AA; /* microlinha do fechamento */
+  --foot-txt:#71717A; /* texto do rodapé */
+  --shadow-rgb:0,0,0; /* cor das sombras em RGB */
+  --cta:#1D6FFF; /* botão de compra (base) */
+  --cta2:#1D6FFF; /* botão de compra (topo do degradê) */
+  --cta-rgb:29,111,255; /* sombra do botão em RGB */
+  --cta-ink:#000000; /* texto em cima do botão de compra */
+  --cta-soft:transparent; /* fundo do ✓ */
+  --star:#1D6FFF; /* estrelas */
+  --strike:#71717A; /* preço riscado / itens que não inclui */
+  --no:#FF4D4D; /* ✕ do "não inclui" */
+  --strike-dark:#EF4444; /* valor riscado no fundo escuro */
+  --av-bg:#1E1E24; /* fundo dos avatares */
+  --dot:#3F3F46; /* bolinhas do carrossel */
+  --plan2:#121216; /* fundo do kit básico */
+  --spin1:#4D8DFF; /* botão girar roleta (topo) */
+  --spin2:#1D6FFF; /* botão girar roleta (base) */
+  --spin-rgb:29,111,255; /* sombra do botão girar */
+  /* ---- FUNDOS DE CADA SEÇÃO (é aqui que a página "muda de cara" para o nicho) ---- */
+  --hero-bg:#000000; /* fundo do topo */
+  --hero-ink:#FFFFFF; /* texto do topo */
+  --hero-mut:#D4D4D8; /* subtítulo do topo */
+  --hero-acc:#1D6FFF; /* trecho colorido do título */
+  --heroimg-bg:#0A0A0D; /* fundo atrás da imagem principal */
+  --s-gal:#27272A; /* "Olha o que você vai imprimir" */
+  --s-pain:#000000; /* dores */
+  --s-what:#000000; /* "O que é" */
+  --s-steps:#000000; /* 3 passos */
+  --s-dep:#27272A; /* depoimentos */
+  --s-bon:#000000; /* bônus (brilho de filamento) */
+  --s-guar:#000000; /* garantia */
+  --s-creator:#000000; /* criador */
+  --s-faq:#27272A; /* perguntas */
+  /* ---- espaços marcados (placeholder): use um tom da paleta, só precisa dar pra ver que falta material ---- */
+  --ph-line:#1D6FFF; --ph-a:#0A0A0D; --ph-b:#121216; --ph-txt:#6FA3FF;
+  /* ---- peças com cor própria (para copiar exatamente uma página modelada; o padrão herda das outras) ---- */
+  --bar:#3F3F46; /* fundo da barra do topo */
+  --bar-ink:#FFFFFF; /* texto da barra do topo */
+  --s-secret:#27272A; /* fundo da faixa do segredo */
+  --s-offer:#27272A; /* fundo da seção da oferta */
+  --s-inside:#27272A; /* fundo da seção "o que você vai encontrar dentro" */
+  --offer-line:transparent; /* faixa fina no topo da oferta (transparent = sem faixa) */
+  --acc-ink:#000000; /* texto em cima da cor de destaque (números dos passos, selos, topo da roleta) */
+  --ok:#00FF66; /* ✓ das listas e preço de hoje */
+  /* ---- roleta: SEMPRE 2 cores que contrastam (uma da página + uma de contraste); nunca fatias da mesma cor ---- */
+  --wheel-a:#1D6FFF; /* fatias ímpares (cor da página) */
+  --wheel-b:#84CC16; /* fatias pares, com o KIT COMPLETO (cor de contraste: se a página for uma cor só, use verde/lima, amarelo ou vermelho) */
+  --wheel-a-ink:#FFFFFF; /* texto nas fatias --wheel-a */
+  --wheel-b-ink:#0A0A0A; /* texto nas fatias --wheel-b */
+}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+.wrap{max-width:520px;margin:0 auto;padding:0 18px}
+.band{padding:40px 0}
+h1,h2,h3{font-family:Poppins,Inter,sans-serif;line-height:1.12;text-wrap:balance;margin:0}
+h1{font-size:clamp(27px,7.4vw,36px);text-align:center;font-weight:800}
+h2{font-size:clamp(23px,6.2vw,29px);text-align:center;font-weight:800}
+h3{font-size:19px;font-weight:800}
+p{margin:0 0 12px}
+.c{text-align:center}
+.red{color:var(--acc-txt)}
+.sub2{color:var(--mut);text-align:center;font-size:15px;margin-top:8px}
+
+/* barra de urgência */
+.bar{position:relative;z-index:40;background:var(--bar);color:var(--bar-ink);display:flex;gap:8px;justify-content:center;align-items:center;padding:13px 12px;font-weight:900;font-size:14.5px;letter-spacing:.02em;text-transform:uppercase}
+.t{background:var(--card);color:var(--acc-txt);border-radius:99px;padding:2px 10px;font-variant-numeric:tabular-nums;white-space:nowrap}
+
+/* topo */
+.hero{background:var(--hero-bg);color:var(--hero-ink);padding-top:30px}
+.hero .sub{color:var(--hero-mut)}
+.hero h1 .red{color:var(--hero-acc)}
+.proof{display:flex;align-items:center;justify-content:center;gap:12px;margin-bottom:16px;flex-wrap:wrap}
+.avs{display:flex}
+.av{width:46px;height:46px;border-radius:50%;border:3px solid var(--card);margin-left:-14px;background:var(--av-bg);overflow:hidden;display:grid;place-items:center;box-shadow:0 6px 14px -6px rgba(var(--shadow-rgb),.5)}
+.av:first-child{margin-left:0}
+.av img{width:100%;height:100%;object-fit:cover}
+.stars{color:var(--star);font-size:20px;letter-spacing:2px;line-height:1}
+.sub{color:var(--mut);text-align:center;font-size:17px;margin:14px auto 0;max-width:30em}
+.scene{display:block;width:100%;height:auto;filter:drop-shadow(0 18px 22px rgba(var(--shadow-rgb),.18))}
+.heroimg{position:relative;aspect-ratio:4/5;display:grid;place-items:center;overflow:hidden;border-radius:24px;margin:24px 6px 0;padding:18px;background:var(--heroimg-bg);box-shadow:0 0 0 6px var(--card),0 26px 50px -24px rgba(var(--shadow-rgb),.5)}
+.heroimg:has(img){aspect-ratio:auto;padding:0;background:none}
+.heroimg img{display:block;width:100%;height:auto}
+/* carrossel "por dentro" (seção escura) */
+.car{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;border-radius:20px;margin:24px 6px 12px;background:var(--card);box-shadow:0 0 0 6px rgba(255,255,255,.12),0 26px 50px -24px rgba(0,0,0,.6)}
+.car::-webkit-scrollbar{display:none}
+.slide{flex:0 0 100%;scroll-snap-align:center;aspect-ratio:3/4;display:grid;place-items:center;overflow:hidden;position:relative}
+.car .slide .ph{width:100%;height:100%;border-radius:0;border:0;min-height:0;margin:0}
+.slide img{position:absolute;inset:0;margin:auto;width:auto;height:94%;max-width:100%;object-fit:contain;display:block;border-radius:16px;box-shadow:0 10px 30px -10px rgba(0,0,0,.7)}
+.dots{display:flex;justify-content:center;gap:4px}
+.dots button{width:26px;height:26px;border:0;background:none;padding:0;cursor:pointer;display:grid;place-items:center}
+.dots button::before{content:"";width:9px;height:9px;border-radius:99px;background:rgba(255,255,255,.3);transition:width .25s}
+.dots button.on::before{width:22px;background:var(--hi)}
+.swipe{font-size:14px;color:var(--dark-mut);text-align:center;margin:4px 0 0}
+
+/* botões */
+.btn{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;min-height:58px;padding:12px 20px;border:0;border-radius:999px;background:linear-gradient(var(--cta2),var(--cta));color:var(--cta-ink);font:900 16px/1.2 Inter,sans-serif;text-transform:uppercase;text-align:center;text-decoration:none;cursor:pointer;box-shadow:0 12px 26px -10px rgba(var(--cta-rgb),.8),inset 0 -3px 0 rgba(0,0,0,.15);animation:pulse 2.2s ease-in-out infinite;margin:22px 0 8px}
+.btn::after{content:"→";font-size:20px}
+.btn.ghost{background:var(--card);color:var(--ink);border:2px solid var(--line2);box-shadow:none;animation:none;min-height:52px;font-size:14px}
+.btn.ghost::after{content:none}
+.btn:focus-visible,button:focus-visible,summary:focus-visible,a:focus-visible{outline:3px solid #1d4ed8;outline-offset:3px}
+@keyframes pulse{50%{transform:scale(1.025)}}
+.small{font-size:13px;color:var(--mut);text-align:center}
+
+/* espaços marcados para o dono preencher */
+.ph{border:2px dashed var(--ph-line);background:repeating-linear-gradient(45deg,var(--ph-a) 0 12px,var(--ph-b) 12px 24px);border-radius:18px;display:grid;place-items:center;text-align:center;padding:20px;color:var(--ph-txt);font-weight:800;font-size:14px;min-height:220px}
+.ph.pill{display:inline-block;min-height:0;padding:3px 10px;border-radius:99px;font-size:12px}
+.ph.txt{display:block;min-height:0;text-align:left;padding:12px 14px;margin:10px 0;font-size:14px;border-radius:12px}
+
+/* galeria de resultados logo no começo */
+.gal{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:20px}
+.gal .ph{min-height:0;aspect-ratio:1;font-size:12.5px;padding:10px;border-radius:16px}
+.gal img{width:100%;height:auto;aspect-ratio:1;object-fit:cover;border-radius:16px;display:block;cursor:zoom-in}
+
+/* listas */
+.xl,.gl{list-style:none;padding:0;margin:12px 0 0}
+.xl li,.gl li{position:relative;padding:6px 0 6px 34px}
+.xl li::before,.gl li::before{content:"✕";position:absolute;left:0;top:7px;width:24px;height:24px;border-radius:50%;background:var(--acc-soft);color:var(--acc-txt);display:grid;place-items:center;font-size:12px;font-weight:900}
+.gl li::before{content:"✓";background:var(--cta-soft);color:var(--ok)}
+
+/* dores */
+.pain{background:var(--s-pain)}
+.dor{display:flex;gap:12px;align-items:flex-start;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px;margin:10px 0;box-shadow:0 4px 12px -8px rgba(var(--shadow-rgb),.25)}
+.x{flex:none;width:24px;height:24px;border-radius:50%;background:var(--acc-soft);color:var(--acc-txt);display:grid;place-items:center;font-weight:900;font-size:13px;margin-top:1px}
+.bridge{background:var(--dark);color:var(--on);border-radius:20px;padding:22px 18px;text-align:center;font:800 19px/1.3 Poppins,sans-serif;margin-top:24px;box-shadow:0 20px 40px -20px rgba(var(--shadow-rgb),.7)}
+.bridge span{color:var(--hi)}
+
+/* solução */
+.secret{background:var(--s-secret);color:var(--on);padding:34px 0}
+.secret h2{text-shadow:0 2px 0 rgba(0,0,0,.25)}
+.secret h2 span{color:var(--hi)}
+.what{background:var(--s-what)}
+.gal-sec{background:var(--s-gal)}
+.deps{background:var(--s-dep)}
+.what h2.l{text-align:left;color:var(--acc-txt);margin-bottom:14px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:22px 18px 14px;margin-top:22px;box-shadow:0 12px 28px -20px rgba(var(--shadow-rgb),.45)}
+.card h3{margin-bottom:4px}
+.card .lbl{font-weight:900;margin:14px 0 0}
+.card .lbl.ok{color:var(--ok)}
+.card .lbl.bad{color:var(--acc-txt)}
+
+/* dentro */
+.dark{background:var(--s-inside);color:var(--dark-txt)}
+.dark h2{color:var(--hi)}
+.item{display:flex;gap:14px;padding:14px 0;border-bottom:1px solid rgba(255,255,255,.12)}
+.item:last-of-type{border:0}
+.ic{flex:none;width:44px;height:44px;border-radius:12px;background:var(--hi);display:grid;place-items:center}
+.item b{display:block;color:var(--on);font-size:17px}
+.item span{color:var(--dark-mut);font-size:15px}
+.tip,.dcard{background:rgba(var(--hi-rgb),.1);border:1px solid rgba(var(--hi-rgb),.35);border-radius:18px;padding:20px 18px;margin-top:20px}
+.dcard{background:rgba(255,255,255,.05);border-color:rgba(255,255,255,.14)}
+.tip h3,.dcard h3{color:var(--hi);margin-bottom:8px}
+.dcard .gl li::before{background:rgba(var(--hi-rgb),.2);color:var(--hi)}
+.dark .ph{margin-top:24px;min-height:200px}
+.dark b{color:var(--on)}
+
+/* passos */
+.steps{background:var(--s-steps)}
+.step{background:var(--card);border-radius:18px;padding:20px;margin:14px 0;border-top:4px solid var(--acc);box-shadow:0 10px 24px -14px rgba(var(--shadow-rgb),.35)}
+.num{width:42px;height:42px;border-radius:12px;background:linear-gradient(var(--acc2),var(--acc));color:var(--acc-ink);display:grid;place-items:center;font:800 20px Poppins;margin-bottom:10px}
+.step h3{font-size:18px;margin-bottom:4px}
+.step p{color:var(--mut);margin:0}
+.note{text-align:center;font-size:17px;margin-top:18px}
+
+/* depoimentos: foto do resultado + frase + nome */
+.rail{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;padding:6px 18px 18px;margin:20px -18px 0}
+.rail::-webkit-scrollbar{display:none}
+.rail>*{flex:0 0 80%;scroll-snap-align:center}
+/* setas e bolinhas dos depoimentos */
+.railnav{display:flex;align-items:center;justify-content:center;gap:16px;margin-top:6px}
+.seta{width:46px;height:46px;border-radius:50%;border:0;padding:0;background:var(--acc);color:var(--acc-ink);display:grid;place-items:center;cursor:pointer;box-shadow:0 8px 20px -8px rgba(var(--hi-rgb),.9);transition:opacity .2s}
+.seta:disabled{opacity:.3;cursor:default}
+.seta svg{width:20px;height:20px}
+.railpts{display:flex;gap:6px}
+.railpts i{width:8px;height:8px;border-radius:99px;background:rgba(255,255,255,.3);transition:width .25s}
+.railpts i.on{width:22px;background:var(--hi)}
+.dep{background:var(--card);border:1px solid var(--line);border-radius:20px;overflow:hidden;box-shadow:0 14px 30px -18px rgba(var(--shadow-rgb),.5);display:flex;flex-direction:column}
+.dep .ph{border-radius:0;border-width:0 0 2px;min-height:210px}
+.dep img.foto{width:100%;aspect-ratio:4/3;object-fit:cover;display:block;cursor:zoom-in}
+.dep .stars{font-size:16px;padding:20px 18px 0}
+.dep .ph.txt{margin:10px 16px 0}
+.dep .who{display:flex;align-items:center;gap:10px;padding:16px 18px 20px;margin-top:auto;font-weight:800}
+.dep .who .av{margin:0;width:36px;height:36px;border-width:2px}
+.rail .ph.print{min-height:300px}
+.rail img.print{width:100%;height:auto;display:block;border-radius:16px;cursor:zoom-in;box-shadow:0 14px 30px -16px rgba(var(--shadow-rgb),.5)}
+
+/* bônus com valor */
+.bon{background:var(--s-bon)}
+.kick{display:table;margin:0 auto 10px;background:var(--acc-soft);color:var(--acc-txt);font-weight:900;font-size:13px;padding:6px 14px;border-radius:99px}
+.bcard{display:flex;gap:14px;align-items:center;background:var(--card);border:2px solid var(--hi-line);border-radius:18px;padding:14px;margin:12px 0;box-shadow:0 10px 22px -16px rgba(var(--hi-shadow-rgb),.6)}
+.bimg{flex:none;width:64px;height:64px;border-radius:14px;background:linear-gradient(160deg,var(--hi-light),var(--hi));display:grid;place-items:center}
+.bcard h3{font-size:17px;line-height:1.15}
+.bcard p{font-size:14px;color:var(--mut);margin:2px 0 6px}
+.vend{font-size:13px;font-weight:800;color:var(--mut)}
+.vend s{color:var(--acc-txt)}
+.gratis{display:inline-block;background:var(--cta);color:var(--cta-ink);font-size:11px;font-weight:900;padding:2px 8px;border-radius:99px;margin-left:4px;white-space:nowrap}
+.total{background:var(--dark);color:var(--on);border-radius:18px;padding:18px;text-align:center;margin-top:18px}
+.total s{color:var(--strike-dark);font-weight:800}
+.total b{display:block;font:800 24px/1.15 Poppins,sans-serif;color:var(--hi);margin-top:4px}
+
+/* oferta */
+.offer{background:var(--s-offer);padding:44px 0 36px;position:relative}
+.offer::before{content:"";position:absolute;left:0;right:0;top:0;height:10px;background:var(--offer-line)}
+.offer>.wrap>h2{color:var(--on)}
+.offer .t{display:table;margin:14px auto 0;font-size:20px;padding:6px 18px;background:var(--card)}
+.lead{color:var(--on);text-align:center;font:800 20px/1.25 Poppins,sans-serif;margin-top:14px}
+.plan{background:var(--card);border-radius:22px;padding:26px 18px 20px;margin-top:26px;position:relative}
+.plan.best{border:4px solid var(--hi);box-shadow:0 20px 40px -18px rgba(0,0,0,.5)}
+.badge{position:absolute;top:-15px;left:50%;transform:translateX(-50%);background:var(--cta);color:var(--cta-ink);font-weight:900;font-size:12px;padding:5px 16px;border-radius:99px;white-space:nowrap}
+.plan h3{text-align:center;font-size:22px}
+.plan .scene{margin:14px 0}
+.plan .kitimg{display:block;width:100%;max-width:420px;height:auto;margin:12px auto 4px}
+.won .kitimg{display:block;width:100%;max-width:260px;height:auto;margin:8px auto 4px}
+.chk{list-style:none;padding:0;margin:16px 0}
+.chk li{padding:5px 0 5px 26px;position:relative}
+.chk li::before{content:"✓";position:absolute;left:2px;color:var(--cta);font-weight:900}
+.chk li.no{color:var(--strike);text-decoration:line-through}
+.chk li.no::before{content:"✕";color:var(--no)}
+.chk .hd{padding-left:0;font-weight:900;color:var(--acc-txt);margin-top:6px}
+.chk .hd::before{content:none}
+.bonus{display:flex;align-items:center;gap:10px;background:var(--hi-bg);border:1.5px solid var(--hi-line);border-radius:12px;padding:8px 12px;margin:6px 0;font-size:14px;font-weight:700}
+.bonus i{font-style:normal;flex:none;background:var(--acc);color:var(--acc-ink);font-size:11px;font-weight:900;padding:3px 8px;border-radius:99px;white-space:nowrap}
+.price{text-align:center;margin-top:18px}
+.de{color:var(--acc-txt);text-decoration:line-through;font-weight:800;font-size:18px}
+.disc{display:inline-block;background:var(--acc);color:var(--acc-ink);font-weight:900;font-size:14px;padding:5px 14px;border-radius:99px;margin:6px 0 8px}
+.hoje{font:800 clamp(26px,7.4vw,36px)/1.1 Poppins,sans-serif;color:var(--ok)}
+.hoje span{display:inline-block;font-size:clamp(52px,14.8vw,64px);line-height:1.05;margin-top:2px;animation:blink 1s ease-in-out infinite;white-space:nowrap}
+@keyframes blink{50%{opacity:.4;transform:scale(1.04)}}
+.por{font-size:12px;font-weight:900;color:var(--mut);letter-spacing:.05em;text-transform:uppercase}
+.val{font:800 32px/1.05 Poppins;white-space:nowrap}
+.eco{color:var(--cta);font-weight:800;font-size:14px;margin-top:4px}
+.plan.simple{background:var(--plan2)}
+.plan.simple h3{font-size:19px}
+.plan.simple .de{font-size:15px;color:var(--strike)}
+.plan.simple .chk{font-size:14.5px;color:var(--mut)}
+.plan.simple .eco{color:var(--mut);font-weight:700;font-size:13px}
+/* "Espere: a opção mais completa está logo abaixo" + 3 setas animadas */
+.espere{display:block;text-align:center;margin:20px 0 0;color:var(--acc-txt);font-weight:900;font-size:18px;line-height:1.3;text-decoration:none;text-wrap:balance}
+.setas{display:flex;flex-direction:column;align-items:center;margin-top:12px}
+.setas svg{width:44px;height:23px;margin-top:-4px;color:var(--acc-txt);opacity:.2;animation:seta 1.4s ease-in-out infinite}
+.setas svg:nth-child(2){animation-delay:.2s}
+.setas svg:nth-child(3){animation-delay:.4s}
+@keyframes seta{0%,100%{opacity:.2;transform:translateY(-4px);color:var(--acc-txt)}50%{opacity:1;transform:translateY(4px);color:var(--hi)}}
+.trust{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:22px}
+.trust span{background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.25);color:var(--on);border-radius:12px;padding:10px 8px;font-size:13px;font-weight:800;text-align:center;display:flex;align-items:center;justify-content:center;gap:6px}
+.trust svg{flex:none}
+
+/* garantia */
+.guar{background:var(--s-guar)}
+.gcard{background:var(--card);border-radius:22px;padding:28px 20px;text-align:center;box-shadow:0 14px 30px -18px rgba(var(--shadow-rgb),.4)}
+.gcard svg{width:84px;height:auto;margin-bottom:8px}
+.gcard p{color:var(--mut)}
+
+/* criador */
+/* mesmo estilo da página do Halloween (foto + texto lado a lado no computador, empilhado no celular) */
+.creator{background:var(--s-creator);text-align:center}
+.creator .box2{max-width:1040px;margin:0 auto;padding:0 18px}
+.creator .kicker{display:inline-block;font:800 13px/1 Poppins,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--acc-txt);background:var(--acc-soft);padding:9px 16px 8px;border-radius:999px;margin-bottom:18px}
+.creator h2{margin-bottom:32px}
+.creator .split{display:grid;grid-template-columns:1fr;gap:28px;text-align:left;align-items:start}
+.creator-pic{display:block;width:100%;max-width:300px;height:auto;margin:0 auto;border-radius:20px;border:4px solid var(--card);box-shadow:0 24px 50px -24px rgba(var(--shadow-rgb),.45)}
+.creator .ph.creator-pic{aspect-ratio:640/1147;min-height:0}
+.creator p{font-size:16px;margin:0 0 14px}
+@media (min-width:821px){
+  .creator{padding:88px 0}
+  .creator h2{font-size:40px;margin-bottom:48px}
+  .creator .split{grid-template-columns:1fr 1fr;gap:56px}
+  .creator-pic{max-width:420px;position:sticky;top:24px}
+  .creator p{font-size:15px}
+}
+
+/* faq */
+.faq{background:var(--s-faq)}
+details{background:var(--card);border:1px solid var(--line);border-radius:14px;margin:10px 0;overflow:hidden}
+summary{list-style:none;cursor:pointer;padding:16px 50px 16px 16px;font-weight:800;position:relative;min-height:44px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";position:absolute;right:14px;top:50%;transform:translateY(-50%);width:26px;height:26px;border-radius:50%;background:var(--acc-soft);color:var(--acc-txt);display:grid;place-items:center;font-weight:900}
+details[open] summary::after{content:"–"}
+details p{padding:0 16px 14px;color:var(--mut);margin:0}
+
+/* fechamento */
+.final{background:radial-gradient(120% 70% at 50% 100%,rgba(var(--hi-rgb),.32),transparent 60%),var(--dark);color:var(--final-txt);padding:52px 0 36px}
+.final h2{color:var(--hi);font-size:clamp(27px,7.4vw,34px)}
+.final p{text-align:center}
+.final .big{font:800 19px/1.35 Poppins,sans-serif;color:var(--on);margin-top:16px}
+.micro{font-size:13px;color:var(--final-mut);text-align:center}
+footer{background:var(--dark2);color:var(--foot-txt);font-size:13px;text-align:center;padding:22px 18px}
+
+/* pop-up da roleta */
+.modal{position:fixed;inset:0;z-index:60;background:rgba(3,8,20,.78);display:none;align-items:center;justify-content:center;padding:16px}
+.modal.on{display:flex}
+.box{background:var(--card);border-radius:22px;width:100%;max-width:400px;max-height:92vh;overflow:auto;position:relative;box-shadow:0 30px 60px -20px rgba(0,0,0,.6)}
+.box .top{background:var(--acc);color:var(--acc-ink);text-align:center;padding:16px 46px 14px;font:800 18px/1.2 Poppins}
+.box .in{padding:16px 18px 18px}
+.xbtn{position:absolute;right:8px;top:8px;width:40px;height:40px;border:0;border-radius:50%;background:rgba(255,255,255,.18);color:var(--on);font-size:22px;cursor:pointer}
+.wheelbox{position:relative;width:min(290px,78vw);margin:4px auto 6px;aspect-ratio:1}
+.wheelbox svg{width:100%;height:100%;display:block}
+#wheel{transition:transform 4.2s cubic-bezier(.17,.67,.12,1);transform-origin:50% 50%;cursor:pointer}
+.pin{position:absolute;left:50%;top:-8px;transform:translateX(-50%);width:0;height:0;border-left:14px solid transparent;border-right:14px solid transparent;border-top:26px solid var(--ink);z-index:2;filter:drop-shadow(0 2px 2px rgba(0,0,0,.3))}
+.spin{background:linear-gradient(var(--spin1),var(--spin2));box-shadow:0 12px 26px -10px rgba(var(--spin-rgb),.8),inset 0 -3px 0 rgba(0,0,0,.15);margin:12px 0 0}
+.won{display:none}
+.won.on{display:block}
+.won .save{display:table;margin:8px auto 10px;background:var(--acc-soft);color:var(--acc-txt);font-weight:900;font-size:13px;padding:5px 14px;border-radius:99px}
+.won .bonus{padding:7px 10px;margin:6px 0;font-size:13.5px}
+.won .acoes{position:sticky;bottom:0;z-index:2;background:var(--card);margin:14px -18px -18px;padding:12px 18px 6px;border-radius:0 0 22px 22px;box-shadow:0 -14px 22px -14px rgba(0,0,0,.45)}
+.won .acoes .btn{display:block;margin:0 0 2px;min-height:0;padding:16px 18px;font-size:15px;line-height:1.3}
+.won .acoes .btn span{white-space:nowrap}
+.won .acoes .btn::after{margin-left:8px;vertical-align:-1px}
+.nao{display:block;text-align:center;color:var(--mut);font-size:13.5px;text-decoration:underline;margin:4px 0 2px;padding:10px}
+
+/* VSL (Wistia): a capa aparece na hora; o player só carrega no toque */
+.vsl{position:relative;max-width:330px;margin:24px auto 0;aspect-ratio:9/16;border-radius:18px;overflow:hidden;background:#000;box-shadow:0 0 0 4px var(--card),0 26px 50px -24px rgba(var(--shadow-rgb),.6)}
+.vsl-target{position:absolute;inset:0}
+.vsl-target wistia-player{display:block;width:100%;height:100%}
+.vsl-facade{position:absolute;inset:0;width:100%;height:100%;border:0;padding:0;background:#000;cursor:pointer;z-index:2;transition:opacity .3s}
+.vsl-facade.is-hidden{opacity:0;pointer-events:none}
+.vsl-facade img{width:100%;height:100%;object-fit:cover;display:block}
+.vsl-play{position:absolute;inset:0;display:grid;place-items:center;background:rgba(0,0,0,.12)}
+.vsl-play>span{width:74px;height:74px;border-radius:50%;background:rgba(255,255,255,.92);display:grid;place-items:center;padding-left:4px;box-shadow:0 8px 30px rgba(0,0,0,.45)}
+.vsl-hint{position:absolute;left:0;right:0;bottom:14px;text-align:center;font-size:12.5px;font-weight:800;color:#fff;text-shadow:0 2px 8px rgba(0,0,0,.85)}
+/* nota de avaliações no topo */
+.nota{display:block;font-size:13px;font-weight:800;color:var(--hero-mut);margin-top:5px}
+/* depoimento: frase e cidade */
+.dep .frase{margin:12px 18px 0;font-size:15px;line-height:1.6}
+.dep .who small{display:block;font-weight:600;color:var(--mut);font-size:12.5px}
+/* bônus com foto */
+.bimg:has(img){width:84px;height:84px;background:none;overflow:hidden}
+.bimg img{width:100%;height:100%;object-fit:cover;display:block}
+
+/* foto ampliada */
+.lb{position:fixed;inset:0;z-index:70;background:rgba(3,6,12,.92);display:none;align-items:center;justify-content:center;padding:20px;cursor:zoom-out}
+.lb.on{display:flex}
+.lb img{max-width:100%;max-height:90vh;border-radius:12px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn,.hoje span,.setas svg{animation:none}.setas svg{opacity:.9}#wheel{transition-duration:.6s}}
+</style>
+<!-- Rastreamento da Tilim -->
+<script async src="https://track.tilimcheckout.com/t.js" data-projeto="xyjsvf79cgxjmp7brbuz4tin"></script>
+</head>
+<body>
+
+<!-- 1. BARRA COM CRONÔMETRO (parada no topo) -->
+<div class="bar" role="timer"><span>Últimos minutos por <span data-pct="completo">94</span>% OFF</span><span class="t">20:00</span></div>
+
+<!-- Desenhos reaproveitados -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <pattern id="mesa" width="8" height="8" patternUnits="userSpaceOnUse"><rect width="8" height="8" fill="#27272A"/><circle cx="4" cy="4" r="1.1" fill="#3F3F46"/></pattern>
+    <linearGradient id="frame" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3F3F46"/><stop offset="1" stop-color="#18181B"/></linearGradient>
+    <linearGradient id="fil" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#6FA3FF"/><stop offset="1" stop-color="#1557D6"/></linearGradient>
+    <linearGradient id="peca" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#6FA3FF"/><stop offset="1" stop-color="#1D6FFF"/></linearGradient>
+    <g id="scene">
+      <ellipse cx="180" cy="252" rx="165" ry="16" fill="#000" opacity=".35"/>
+      <!-- bancada -->
+      <rect x="22" y="214" width="316" height="30" rx="15" fill="#1F1F1F"/>
+      <path d="M40 222 h280" stroke="#333333" stroke-width="2" stroke-linecap="round"/>
+      <!-- rolo de filamento -->
+      <g>
+        <circle cx="298" cy="58" r="40" fill="#111111" stroke="#45454D" stroke-width="3"/>
+        <circle cx="298" cy="58" r="34" fill="url(#fil)"/>
+        <g fill="none" stroke="#1557D6" stroke-width="1.4" opacity=".55"><circle cx="298" cy="58" r="28"/><circle cx="298" cy="58" r="22"/></g>
+        <circle cx="298" cy="58" r="14" fill="#111111" stroke="#45454D" stroke-width="3"/>
+        <circle cx="298" cy="58" r="5" fill="#A1A1AA"/>
+      </g>
+      <!-- impressora 3D -->
+      <rect x="48" y="24" width="12" height="160" rx="4" fill="url(#frame)"/>
+      <rect x="195" y="24" width="12" height="160" rx="4" fill="url(#frame)"/>
+      <rect x="44" y="16" width="167" height="14" rx="6" fill="url(#frame)" stroke="#45454D"/>
+      <rect x="40" y="176" width="175" height="40" rx="8" fill="url(#frame)" stroke="#45454D"/>
+      <rect x="52" y="186" width="42" height="20" rx="3" fill="#0A0A0A"/>
+      <rect x="56" y="191" width="26" height="4" rx="2" fill="#1D6FFF"/>
+      <rect x="56" y="198" width="16" height="3" rx="1.5" fill="#1D6FFF"/>
+      <circle cx="106" cy="196" r="5" fill="#1D6FFF"/>
+      <rect x="70" y="164" width="118" height="12" rx="3" fill="url(#mesa)" stroke="#45454D"/>
+      <!-- peça saindo da mesa -->
+      <path d="M110 164 L106 142 L114 118 L144 118 L152 142 L148 164Z" fill="url(#peca)"/>
+      <g stroke="#fff" stroke-width="1" opacity=".22"><path d="M108 158h42M107 152h44M106 146h46M108 140h42M110 134h38M112 128h34M113 122h32"/></g>
+      <path d="M114 118 L106 142 L110 164" fill="none" stroke="#0A0A0A" stroke-width="1" opacity=".25"/>
+      <ellipse cx="129" cy="117" rx="15" ry="3" fill="#6FA3FF" opacity=".9"/>
+      <!-- eixo e cabeçote -->
+      <rect x="54" y="84" width="148" height="8" rx="4" fill="#45454D"/>
+      <rect x="112" y="72" width="34" height="32" rx="6" fill="#F4F4F5" stroke="#A1A1AA" stroke-width="1.5"/>
+      <circle cx="129" cy="88" r="8" fill="#D4D4D8" stroke="#A1A1AA" stroke-width="1.5"/>
+      <path d="M129 82v12M123 88h12" stroke="#A1A1AA" stroke-width="1.5"/>
+      <path d="M124 104 h10 l-3 9 h-4z" fill="#1D6FFF"/>
+      <path d="M266 68 C 232 108, 182 30, 140 72" stroke="#1D6FFF" stroke-width="3" fill="none" stroke-linecap="round"/>
+      <!-- arquivo STL -->
+      <g transform="rotate(6 264 150)">
+        <path d="M228 104 h56 l16 16 v70 a6 6 0 0 1 -6 6 h-66 a6 6 0 0 1 -6 -6 v-80 a6 6 0 0 1 6 -6z" fill="#fff"/>
+        <path d="M284 104 v12 a4 4 0 0 0 4 4 h12z" fill="#D4D4D8"/>
+        <text x="261" y="150" text-anchor="middle" font-family="Poppins,sans-serif" font-weight="800" font-size="28" fill="#1D6FFF">STL</text>
+        <rect x="234" y="160" width="54" height="16" rx="8" fill="#1D6FFF"/>
+        <text x="261" y="171.5" text-anchor="middle" font-family="Inter,sans-serif" font-weight="900" font-size="8.5" fill="#0A0A0A">PRA VENDER</text>
+        <rect x="240" y="182" width="42" height="4" rx="2" fill="#D4D4D8"/>
+      </g>
+      <!-- peças prontas na bancada -->
+      <g>
+        <path d="M238 214 l3 -22 h18 l3 22z" fill="#1D6FFF"/>
+        <path d="M241 192 h18" stroke="#fff" stroke-width="1.5" opacity=".5"/>
+        <path d="M300 214 h40 l-4 -8 h-12 l-10 -40 h-8 l8 40 h-10z" fill="#1D6FFF"/>
+        <rect x="304" y="150" width="20" height="34" rx="3" fill="#111111" stroke="#A1A1AA" stroke-width="1.5" transform="rotate(14 314 167)"/>
+        <circle cx="282" cy="204" r="6" fill="none" stroke="#D4D4D8" stroke-width="2.5"/>
+        <rect x="272" y="206" width="16" height="9" rx="2" fill="#6FA3FF" transform="rotate(-10 280 210)"/>
+      </g>
+    </g>
+    <g id="pessoa"><circle cx="12" cy="9" r="5" fill="#8A8A8A"/><path d="M2 24c1-6 5-9 10-9s9 3 10 9z" fill="#8A8A8A"/></g>
+  </defs>
+</svg>
+
+<!-- 2. TOPO -->
+<header class="hero band">
+  <div class="wrap">
+    <div class="proof">
+      <div class="avs" aria-hidden="true">
+        <span class="av"><img src="img/dep-marina.webp" alt=""></span>
+        <span class="av"><img src="img/dep-luis.webp" alt=""></span>
+        <span class="av"><img src="img/dep-ricardo.webp" alt=""></span>
+      </div>
+      <div>
+        <div class="stars" aria-label="5 estrelas">★★★★★</div>
+        <span class="nota">+7.598 avaliações</span>
+      </div>
+    </div>
+    <h1>Você Só Precisa da Sua Impressora 3D: <span class="red">Milhares de Arquivos STL</span> Pra Vender!</h1>
+    <p class="sub">Animes, desenhos, religião, mitologia, decoração e muito mais, prontos pra imprimir e vender, <b>sem perder horas procurando arquivo que falha no meio.</b></p>
+
+    <!-- VSL (Wistia, a mesma da Vision Prime): a capa aparece na hora e o vídeo só carrega quando a pessoa toca -->
+    <div class="vsl"><div class="vsl-target" id="vsl-target"></div><button type="button" class="vsl-facade" id="vsl-facade" aria-label="Assistir ao vídeo"><img src="img/capa-video.webp" alt="VISION PRIME STL: veja como funciona" width="360" height="640" fetchpriority="high" decoding="async"><span class="vsl-play"><span><svg width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 4.5v15l12-7.5z" fill="#0A0A0A"/></svg></span></span><span class="vsl-hint">▶ ASSISTA COM O SOM LIGADO</span></button></div>
+
+    <a class="btn" href="#oferta">Quero os arquivos STL</a>
+    <p class="c" style="margin-top:18px">Pra quem tem impressora 3D e quer <b>vender na Shopee, no Mercado Livre, no Instagram e pros conhecidos.</b></p>
+    <p class="c"><b>É só escolher o arquivo, mandar imprimir e anunciar!</b></p>
+  </div>
+</header>
+
+<!-- 3. RESULTADOS LOGO NO COMEÇO -->
+<section class="gal-sec band" style="padding-top:8px">
+  <div class="wrap">
+    <h2>Olha o que você vai imprimir em casa</h2>
+    <p class="sub2">Algumas das coleções que vêm no pack.</p>
+    <div class="gal">
+      <img src="img/01-animes.webp" alt="Coleção de animes em 3D" width="1024" height="1024" loading="lazy" decoding="async">
+      <img src="img/02-desenhos.webp" alt="Coleção de desenhos em 3D" width="1024" height="1024" loading="lazy" decoding="async">
+      <img src="img/03-religiao.webp" alt="Coleção de religião em 3D" width="1024" height="1024" loading="lazy" decoding="async">
+      <img src="img/04-mitologia.webp" alt="Coleção de mitologia em 3D" width="1024" height="1024" loading="lazy" decoding="async">
+      <img src="img/05-decoracao.webp" alt="Coleção de decoração em 3D" width="1024" height="1024" loading="lazy" decoding="async">
+      <img src="img/06-diversos.webp" alt="Coleção de modelos diversos em 3D" width="1024" height="1024" loading="lazy" decoding="async">
+    </div>
+    <a class="btn" href="#oferta">Quero imprimir as minhas</a>
+  </div>
+</section>
+
+<!-- 4. DORES (curtas) + PONTE -->
+<section class="pain band">
+  <div class="wrap">
+    <h2>Se você chegou até aqui, provavelmente já passou por isso:</h2>
+    <div style="margin-top:22px">
+      <div class="dor"><span class="x">✕</span><span>Passou horas rodando site atrás de site de modelos e <b>não achou nada que valesse a pena vender.</b></span></div>
+      <div class="dor"><span class="x">✕</span><span>Baixou um STL bonito e a impressão <b>falhou no meio</b>, depois de horas de máquina ligada.</span></div>
+      <div class="dor"><span class="x">✕</span><span>A impressora <b>fica parada</b> boa parte da semana porque você não sabe mais o que imprimir.</span></div>
+      <div class="dor"><span class="x">✕</span><span>Imprimiu um monte de peça bonita que ficou na gaveta, porque <b>ninguém comprou.</b></span></div>
+      <div class="dor"><span class="x">✕</span><span>Já pensou em vender na Shopee ou no Mercado Livre, mas <b>tem medo de anunciar peça que dá problema</b> e não sabe quanto cobrar.</span></div>
+      <div class="dor"><span class="x">✕</span><span>E filamento não tá barato: cada impressão errada é <b>filamento e energia jogados fora.</b></span></div>
+    </div>
+    <div class="bridge">Só que existe um jeito <span>MUITO mais fácil</span> de fazer sua impressora 3D dar lucro!</div>
+  </div>
+</section>
+
+<!-- 5. SOLUÇÃO: O QUE É + PRA QUEM É -->
+<section class="secret">
+  <div class="wrap"><h2>O segredo não é ter a impressora mais cara. É <span>imprimir o que já vende!</span></h2></div>
+</section>
+<section class="what band">
+  <div class="wrap">
+    <h2 class="l">O que é o VISION PRIME STL?</h2>
+    <p>Uma <b>biblioteca digital com mais de 97 mil arquivos STL</b> prontos pra imprimir, separados por categoria. Feita pra quem tem impressora 3D e quer uma renda extra com ela, <b>mesmo quem nunca vendeu uma peça na vida.</b></p>
+    <p>São modelos testados e separados por categoria: animes, desenhos, religião, mitologia, decoração e muito mais. Você acha o que quer em segundos e imprime sem medo de arquivo que trava no meio.</p>
+    <p>Imagine a impressora trabalhando enquanto você faz outra coisa, e cada peça que sai dela <b>já indo pra um pedido na Shopee ou no Mercado Livre.</b></p>
+    <p><b>E o melhor: funciona com a impressora que você já tem, de qualquer marca.</b></p>
+    <a class="btn" href="#oferta">Quero esse atalho</a>
+  </div>
+</section>
+
+<!-- 6. O QUE VEM DENTRO -->
+<section class="dark band">
+  <div class="wrap">
+    <h2>O que você vai encontrar dentro</h2>
+    <div style="margin-top:18px">
+      <div class="item"><div class="ic"><svg width="26" height="26" viewBox="0 0 26 26"><path d="M13 3l2.9 6 6.6.9-4.8 4.6 1.2 6.5L13 17.9 7.1 21l1.2-6.5L3.5 9.9l6.6-.9z" fill="#fff" stroke="#0A0A0A" stroke-width="1.4" stroke-linejoin="round"/></svg></div><div><b>Animes</b><span>Personagens e cenas dos animes que a galera mais procura.</span></div></div>
+      <div class="item"><div class="ic"><svg width="26" height="26" viewBox="0 0 26 26"><circle cx="13" cy="13" r="9.5" fill="#fff" stroke="#0A0A0A" stroke-width="1.4" stroke-linejoin="round"/><circle cx="9.8" cy="11" r="1.4" fill="#0A0A0A"/><circle cx="16.2" cy="11" r="1.4" fill="#0A0A0A"/><path d="M8.5 15.2q4.5 4 9 0" fill="none" stroke="#1D6FFF" stroke-width="1.8" stroke-linecap="round"/></svg></div><div><b>Desenhos</b><span>Personagens de desenhos que fazem sucesso com criança e adulto.</span></div></div>
+      <div class="item"><div class="ic"><svg width="26" height="26" viewBox="0 0 26 26"><path d="M11 3h4v6h5v4h-5v10h-4V13H6V9h5z" fill="#fff" stroke="#0A0A0A" stroke-width="1.4" stroke-linejoin="round"/></svg></div><div><b>Religião</b><span>Santos, imagens e peças religiosas que vendem o ano todo.</span></div></div>
+      <div class="item"><div class="ic"><svg width="26" height="26" viewBox="0 0 26 26"><path d="M15 2 6 14h6l-2 10 9-13h-6z" fill="#fff" stroke="#0A0A0A" stroke-width="1.4" stroke-linejoin="round"/></svg></div><div><b>Mitologia</b><span>Deuses, guerreiros e criaturas lendárias pra colecionar.</span></div></div>
+      <div class="item"><div class="ic"><svg width="26" height="26" viewBox="0 0 26 26"><path d="M9 3h8M10 3c0 4-5 6-5 11 0 4.5 3.5 8 8 8s8-3.5 8-8c0-5-5-7-5-11" fill="#fff" stroke="#0A0A0A" stroke-width="1.4" stroke-linejoin="round"/><path d="M6.5 11h13M6 15h14M7 19h12" stroke="#1D6FFF" stroke-width="1.1"/></svg></div><div><b>Decoração</b><span>Vasos, luminárias e enfeites pra deixar a casa bonita.</span></div></div>
+      <div class="item"><div class="ic"><svg width="26" height="26" viewBox="0 0 26 26"><rect x="3" y="3" width="9" height="9" rx="2" fill="#fff" stroke="#0A0A0A" stroke-width="1.4" stroke-linejoin="round"/><rect x="14" y="3" width="9" height="9" rx="2" fill="#1D6FFF" stroke="#0A0A0A" stroke-width="1.4" stroke-linejoin="round"/><rect x="3" y="14" width="9" height="9" rx="2" fill="#1D6FFF" stroke="#0A0A0A" stroke-width="1.4" stroke-linejoin="round"/><rect x="14" y="14" width="9" height="9" rx="2" fill="#fff" stroke="#0A0A0A" stroke-width="1.4" stroke-linejoin="round"/></svg></div><div><b>Diversos</b><span>Miniaturas, figuras, veículos, utensílios e muito mais.</span></div></div>
+    </div>
+    <p style="margin-top:14px"><b>Tudo testado e separado por categoria, pra baixar e mandar imprimir!</b></p>
+
+    <!-- Carrossel "por dentro": 3 prints da área de membros (sem a barra de status do celular) -->
+    <div class="car" id="car" aria-roledescription="carrossel" aria-label="Por dentro do conteúdo">
+      <div class="slide"><img src="img/print-1.webp" alt="Tela inicial da Central VISION PRIME STL" width="515" height="1120" loading="lazy" decoding="async"></div>
+      <div class="slide"><img src="img/print-2.webp" alt="Busca e pastas por categoria na área de membros" width="515" height="1120" loading="lazy" decoding="async"></div>
+      <div class="slide"><img src="img/print-3.webp" alt="Pasta dos bônus premium com as coleções" width="515" height="1120" loading="lazy" decoding="async"></div>
+    </div>
+    <div class="railnav">
+      <button type="button" class="seta" id="carPrev" aria-label="Print anterior"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+      <div class="dots" id="dots"></div>
+      <button type="button" class="seta" id="carNext" aria-label="Próximo print"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+    </div>
+    <p class="swipe">Arraste para o lado e veja por dentro.</p>
+
+    <div class="tip">
+      <h3>Funciona na sua impressora</h3>
+      <p><b>Você NÃO precisa de impressora cara nem de programa pago!</b></p>
+      <p>STL é o formato padrão da impressão 3D: abre na Creality, Bambu Lab, Anycubic, Elegoo, Prusa e nas outras, pelo fatiador que você já usa (Cura, Bambu Studio, OrcaSlicer ou PrusaSlicer).</p>
+      <p style="margin:0">É só abrir, fatiar e imprimir, sem precisar saber modelar nada.</p>
+    </div>
+
+    <div class="dcard">
+      <h3>Pra quem você pode vender</h3>
+      <ul class="gl">
+        <li>Clientes da Shopee e do Mercado Livre.</li>
+        <li>Seguidores no Instagram e grupos do WhatsApp.</li>
+        <li>Lojas de presentes e decoração da sua cidade.</li>
+        <li>Encomendas pra festas e datas comemorativas.</li>
+        <li>Quem já pergunta "você imprime isso pra mim?".</li>
+      </ul>
+      <p style="margin:10px 0 0"><b>Tudo começando pequeno, da sua casa!</b></p>
+    </div>
+    <a class="btn" href="#oferta">Quero receber tudo isso</a>
+  </div>
+</section>
+
+<!-- 7. 3 PASSOS -->
+<section class="steps band">
+  <div class="wrap">
+    <h2 class="red">Não tem segredo!</h2>
+    <p class="c" style="font-weight:800;color:var(--mut);margin-top:6px">Tudo em 3 passos simples:</p>
+    <div class="step"><div class="num">1</div><h3>Passo 1: escolha</h3><p>Entre na área de membros e escolha o modelo na categoria que você quer vender.</p></div>
+    <div class="step"><div class="num">2</div><h3>Passo 2: imprima</h3><p>Abra o STL no seu fatiador, escolha o filamento e aperte o play.</p></div>
+    <div class="step"><div class="num">3</div><h3>Passo 3: anuncie e venda</h3><p>Tire a foto, anuncie na Shopee, no Mercado Livre ou no WhatsApp e envie.</p></div>
+    <p class="note">Sem saber modelar. Sem programa pago. Sem horas garimpando arquivo.</p>
+    <p class="c"><b>Você faz tudo do seu computador e da sua impressora, em casa!</b></p>
+    <a class="btn" href="#oferta">Quero começar hoje</a>
+  </div>
+</section>
+
+<!-- 8. DEPOIMENTOS: foto do resultado + frase + nome (tudo real) -->
+<section class="deps band">
+  <div class="wrap">
+    <h2>Veja o que os clientes estão dizendo</h2>
+    <div class="rail" id="depRail">
+      <div class="dep"><div class="stars">★★★★★</div><p class="frase">"Minha impressora é uma Ender 3 das mais básicas, então achei que os arquivos não iam rodar bem. Mas que nada! Já imprimi mais de 60 peças e todas saíram certinho. Os modelos são muito bons e funcionam sem problema."</p><div class="who"><span class="av"><img src="img/dep-marina.webp" alt=""></span><span>Marina H.<small>Poços de Caldas – MG</small></span></div></div>
+      <div class="dep"><div class="stars">★★★★★</div><p class="frase">"Fiquei na dúvida se ia dar certo vender, e na primeira semana no marketplace realmente não saiu nada. Mas não desisti, arrumei o preço, melhorei as fotos e na outra semana as vendas começaram. Um mês depois já tenho cliente fixo me chamando toda semana. Essa variedade de mais de 97 mil opções facilita demais, porque você testa vários nichos até acertar."</p><div class="who"><span class="av"><img src="img/dep-luis.webp" alt=""></span><span>Luis M.<small>Caxias do Sul – RS</small></span></div></div>
+      <div class="dep"><div class="stars">★★★★★</div><p class="frase">"Achei que teria muita quantidade e pouca qualidade, mas peguei uns 15 modelos diferentes e todos imprimiram sem problema nenhum. Não achei nada corrompido ou com erro, os moldes são muito bem feitos. Estou usando tem umas 3 semanas e ainda nem cheguei perto de explorar 10% de tudo o que tem lá."</p><div class="who"><span class="av"><img src="img/dep-ricardo.webp" alt=""></span><span>Ricardo A.<small>Osasco – SP</small></span></div></div>
+    </div>
+    <div class="railnav">
+      <button type="button" class="seta" id="depPrev" aria-label="Depoimento anterior"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+      <div class="railpts" id="depPts" aria-hidden="true"></div>
+      <button type="button" class="seta" id="depNext" aria-label="Próximo depoimento"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+    </div>
+  </div>
+</section>
+
+<!-- 9. BÔNUS COM VALOR (valores no CONFIG) -->
+<section class="bon band">
+  <div class="wrap">
+    <span class="kick">Presentes pra você</span>
+    <h2>10 bônus de graça no Kit Completo</h2>
+    <div style="margin-top:18px">
+      <div class="bcard"><div class="bimg"><img src="img/b01-veiculos.webp" alt="Veículos 3D profissionais" width="84" height="84" loading="lazy" decoding="async"></div><div><h3>Veículos 3D profissionais</h3><p>Carros, motos e caminhões pra miniaturas e colecionáveis.</p><span class="vend">Vendido por <s data-bv="0">R$ 35,90</s></span><span class="gratis">GRÁTIS</span></div></div>
+      <div class="bcard"><div class="bimg"><img src="img/b02-herois.webp" alt="Personagens heroicos" width="84" height="84" loading="lazy" decoding="async"></div><div><h3>Personagens heroicos</h3><p>Heróis dos quadrinhos, emblemas e itens de colecionador.</p><span class="vend">Vendido por <s data-bv="1">R$ 39,00</s></span><span class="gratis">GRÁTIS</span></div></div>
+      <div class="bcard"><div class="bimg"><img src="img/b03-chaveiros.webp" alt="Chaveiros personalizados" width="84" height="84" loading="lazy" decoding="async"></div><div><h3>Chaveiros personalizados</h3><p>+1.000 modelos: logos, esportes e temas geek. Venda rápida.</p><span class="vend">Vendido por <s data-bv="2">R$ 25,90</s></span><span class="gratis">GRÁTIS</span></div></div>
+      <div class="bcard"><div class="bimg"><img src="img/b04-utensilios.webp" alt="Utensílios para casa" width="84" height="84" loading="lazy" decoding="async"></div><div><h3>Utensílios para casa</h3><p>Suportes, organizadores e adaptadores que resolvem o dia a dia.</p><span class="vend">Vendido por <s data-bv="3">R$ 49,90</s></span><span class="gratis">GRÁTIS</span></div></div>
+      <div class="bcard"><div class="bimg"><img src="img/b05-articulados.webp" alt="Maleáveis e dobráveis" width="84" height="84" loading="lazy" decoding="async"></div><div><h3>Maleáveis e dobráveis</h3><p>+1.300 articulados com movimento: animais e brinquedos.</p><span class="vend">Vendido por <s data-bv="4">R$ 59,90</s></span><span class="gratis">GRÁTIS</span></div></div>
+      <div class="bcard"><div class="bimg"><img src="img/b06-classicos.webp" alt="Clássicos dos desenhos" width="84" height="84" loading="lazy" decoding="async"></div><div><h3>Clássicos dos desenhos</h3><p>+30 personagens nostálgicos da TV.</p><span class="vend">Vendido por <s data-bv="5">R$ 89,90</s></span><span class="gratis">GRÁTIS</span></div></div>
+      <div class="bcard"><div class="bimg"><img src="img/b07-mascaras.webp" alt="Máscaras em 3D" width="84" height="84" loading="lazy" decoding="async"></div><div><h3>Máscaras em 3D</h3><p>Máscaras pra cosplay e decoração.</p><span class="vend">Vendido por <s data-bv="6">R$ 69,90</s></span><span class="gratis">GRÁTIS</span></div></div>
+      <div class="bcard"><div class="bimg"><img src="img/b08-pokemon.webp" alt="Coleção Pokémon em 3D" width="84" height="84" loading="lazy" decoding="async"></div><div><h3>Coleção Pokémon em 3D</h3><p>+100 modelos das gerações clássicas.</p><span class="vend">Vendido por <s data-bv="7">R$ 39,00</s></span><span class="gratis">GRÁTIS</span></div></div>
+      <div class="bcard"><div class="bimg"><img src="img/b09-brinquedos.webp" alt="Brinquedos em 3D" width="84" height="84" loading="lazy" decoding="async"></div><div><h3>Brinquedos em 3D</h3><p>Carrinhos, piões, quebra-cabeças e muito mais.</p><span class="vend">Vendido por <s data-bv="8">R$ 39,00</s></span><span class="gratis">GRÁTIS</span></div></div>
+      <div class="bcard"><div class="bimg"><img src="img/b10-especial.webp" alt="Modelos premium únicos" width="84" height="84" loading="lazy" decoding="async"></div><div><h3>Modelos premium únicos</h3><p>Centenas de peças com design diferente, que se destacam.</p><span class="vend">Vendido por <s data-bv="9">R$ 79,90</s></span><span class="gratis">GRÁTIS</span></div></div>
+    </div>
+    <div class="total">Total em bônus: <s data-bv="total">R$ 528,30</s><b>Hoje: GRÁTIS no Kit Completo</b></div>
+  </div>
+</section>
+
+<!-- 10. OFERTA -->
+<section class="offer" id="oferta">
+  <div class="wrap">
+    <h2>Escolha seu kit</h2>
+    <span class="t">20:00</span>
+    <p class="lead">Não fique só no básico! Leve a biblioteca COMPLETA!</p>
+
+    <div class="plan simple">
+      <h3>KIT BÁSICO</h3>
+      <p class="small" style="margin-top:4px">Pra começar com o essencial</p>
+      <ul class="chk">
+        <li><b>+47.000 arquivos STL</b>, com acesso por 1 ano</li>
+        <li>Bônus 1 e 2: Veículos 3D e Personagens heroicos</li>
+        <li>Acesso imediato no e-mail</li>
+        <li class="hd">Não inclui:</li>
+        <li class="no">+50.000 arquivos extras do Kit Completo</li>
+        <li class="no">Acesso vitalício e download ilimitado</li>
+        <li class="no">Bônus 3: Chaveiros personalizados</li>
+        <li class="no">Bônus 4: Utensílios para casa</li>
+        <li class="no">Bônus 5: Maleáveis e dobráveis</li>
+        <li class="no">Bônus 6: Clássicos dos desenhos</li>
+        <li class="no">Bônus 7: Máscaras em 3D</li>
+        <li class="no">Bônus 8: Coleção Pokémon em 3D</li>
+        <li class="no">Bônus 9: Brinquedos em 3D</li>
+        <li class="no">Bônus 10: Modelos premium únicos</li>
+      </ul>
+      <div class="price">
+        <div class="de">De <span data-de="simples">R$ 189,90</span></div>
+        <div class="por">por apenas</div>
+        <div class="val" data-por="simples">R$ 10,00</div>
+        <div class="eco">Você economiza <span data-eco="simples">R$ 179,90</span>.</div>
+      </div>
+      <button class="btn ghost" id="btnSimples" type="button">Quero só o básico</button>
+      <a class="espere" href="#kitCompleto">Espere: a opção mais completa está logo abaixo<span class="setas" aria-hidden="true"><svg viewBox="0 0 34 18"><path d="M4 3l13 12L30 3" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg><svg viewBox="0 0 34 18"><path d="M4 3l13 12L30 3" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg><svg viewBox="0 0 34 18"><path d="M4 3l13 12L30 3" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a>
+    </div>
+
+    <div class="plan best" id="kitCompleto">
+      <span class="badge">MAIS VENDIDO</span>
+      <h3>KIT COMPLETO</h3>
+      <img class="kitimg" src="img/kit-completo.webp" alt="VISION PRIME STL Kit Completo" width="840" height="840" loading="lazy" decoding="async">
+      <ul class="chk">
+        <li><b>+97.000 arquivos STL</b> (mais que o dobro do básico)</li>
+        <li>Animes e desenhos</li>
+        <li>Religião e mitologia</li>
+        <li>Decoração</li>
+        <li>Miniaturas, figuras e muito mais</li>
+        <li>Arquivos testados e separados por categoria</li>
+        <li>Download ilimitado</li>
+        <li>Acesso vitalício</li>
+        <li>Acesso imediato no e-mail</li>
+      </ul>
+      <div class="bonus"><i>BÔNUS 1</i>Veículos 3D profissionais</div>
+      <div class="bonus"><i>BÔNUS 2</i>Personagens heroicos</div>
+      <div class="bonus"><i>BÔNUS 3</i>Chaveiros personalizados</div>
+      <div class="bonus"><i>BÔNUS 4</i>Utensílios para casa</div>
+      <div class="bonus"><i>BÔNUS 5</i>Maleáveis e dobráveis</div>
+      <div class="bonus"><i>BÔNUS 6</i>Clássicos dos desenhos</div>
+      <div class="bonus"><i>BÔNUS 7</i>Máscaras em 3D</div>
+      <div class="bonus"><i>BÔNUS 8</i>Coleção Pokémon em 3D</div>
+      <div class="bonus"><i>BÔNUS 9</i>Brinquedos em 3D</div>
+      <div class="bonus"><i>BÔNUS 10</i>Modelos premium únicos</div>
+      <div class="price">
+        <div class="de">de <span data-de="completo">R$ 489,90</span></div>
+        <span class="disc"><span data-pct="completo">94</span>% DE DESCONTO</span>
+        <div class="hoje">SOMENTE HOJE <span data-por="completo">R$ 27,90</span></div>
+        <div class="eco">Você economiza <span data-eco="completo">R$ 462,00</span>.</div>
+      </div>
+      <a class="btn" data-go="checkoutCompleto" data-valor="completo" href="#">Sim! Quero o kit completo</a>
+    </div>
+
+    <div class="trust">
+      <span><svg width="16" height="16" viewBox="0 0 16 16"><rect x="3" y="7" width="10" height="7" rx="2" fill="#fff"/><path d="M5 7V5a3 3 0 0 1 6 0v2" stroke="#fff" stroke-width="2" fill="none"/></svg>Compra 100% segura</span>
+      <span><svg width="16" height="16" viewBox="0 0 16 16"><path d="M9 1 3 9h4l-1 6 6-8H8z" fill="#fff"/></svg>Acesso imediato</span>
+      <span><svg width="16" height="16" viewBox="0 0 16 16"><path d="M8 1 14 3v5c0 3.5-2.6 6-6 7-3.4-1-6-3.5-6-7V3z" fill="#fff"/></svg>Garantia de 7 dias</span>
+      <span><svg width="16" height="16" viewBox="0 0 100 100" role="img" aria-label="Pix"><defs><mask id="pixCorte"><rect width="100" height="100" fill="#fff"/><path d="M8 27H27Q31 27 34 30L46 42Q50 46 54 42L66 30Q69 27 73 27H92M8 73H27Q31 73 34 70L46 58Q50 54 54 58L66 70Q69 73 73 73H92" fill="none" stroke="#000" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/></mask></defs><path d="M50 8 92 50 50 92 8 50Z" fill="#fff" stroke="#fff" stroke-width="12" stroke-linejoin="round" mask="url(#pixCorte)"/></svg>Pagamento no PIX</span>
+    </div>
+  </div>
+</section>
+
+<!-- 13. GARANTIA -->
+<section class="guar band">
+  <div class="wrap">
+    <div class="gcard">
+      <svg viewBox="0 0 84 96" aria-hidden="true"><path d="M42 4 78 16v28c0 24-16 40-36 48C22 84 6 68 6 44V16z" style="fill:var(--acc)"/><path d="M42 12 70 22v22c0 19-12 32-28 39-16-7-28-20-28-39V22z" style="fill:var(--acc2)"/><path d="M27 48l10 10 20-22" stroke="#fff" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <h2>Risco zero: garantia de 7 dias</h2>
+      <p style="margin-top:10px">Sua compra é protegida por uma garantia de 7 dias.</p>
+      <p style="margin:0">Se não gostar dos arquivos, é só pedir o reembolso dentro do prazo. Simples assim.</p>
+    </div>
+    <a class="btn" href="#oferta">Quero comprar sem risco</a>
+  </div>
+</section>
+
+<!-- 15. PERGUNTAS FREQUENTES -->
+<section class="faq band">
+  <div class="wrap">
+    <h2>Dúvidas frequentes</h2>
+    <div style="margin-top:20px">
+      <details><summary>Recebo alguma coisa na minha casa?</summary><p>Não. É um produto 100% digital: você recebe o acesso no e-mail e baixa os arquivos no computador.</p></details>
+      <details><summary>Funciona com a minha impressora?</summary><p>Sim. STL é o formato padrão da impressão 3D e abre em qualquer fatiador (Cura, Bambu Studio, OrcaSlicer, PrusaSlicer, Chitubox), em impressora de filamento ou de resina, de qualquer marca.</p></details>
+      <details><summary>Sou iniciante. Vou conseguir?</summary><p>Vai. Se você já consegue imprimir uma peça simples, consegue usar o pack: é escolher o arquivo, abrir no fatiador e imprimir. Os arquivos já vêm testados e separados por categoria.</p></details>
+      <details><summary>Preciso comprar programa ou impressora cara?</summary><p>Não. Os fatiadores mais usados (Cura, Bambu Studio, OrcaSlicer e PrusaSlicer) são gratuitos, e os arquivos funcionam em impressoras de entrada.</p></details>
+      <details><summary>Quanto tempo leva pra imprimir uma peça?</summary><p>Depende do tamanho e do filamento. Chaveiros e peças pequenas saem em minutos; vasos e luminárias podem levar algumas horas. O fatiador mostra o tempo antes de você imprimir.</p></details>
+      <details><summary>Serve pra quem tem uma impressora só?</summary><p>Serve. Dá pra começar com uma: muitos modelos são pequenos e rápidos, e você escolhe o que cabe na sua mesa de impressão.</p></details>
+      <details><summary>Posso vender as peças que eu imprimir?</summary><p>Pode vender as peças impressas: é pra isso que o pack existe. Só não revenda nem compartilhe os arquivos STL. E não imprima pra vender personagens, logos ou marcas famosas (desenhos, games, times): isso fere direito autoral e de marca, e a Shopee e o Mercado Livre tiram esses anúncios do ar.</p></details>
+      <details><summary>Como recebo o acesso?</summary><p>Assim que o pagamento é aprovado, o acesso chega no seu e-mail. No PIX a aprovação costuma ser na hora.</p></details>
+      <details><summary>E se eu não gostar?</summary><p>Você tem garantia de 7 dias. Se os arquivos não atenderem ao que você esperava, é só pedir o reembolso dentro desse prazo.</p></details>
+    </div>
+    <a class="btn" href="#oferta">Quero começar agora</a>
+  </div>
+</section>
+
+<!-- 16. FECHAMENTO -->
+<section class="final">
+  <div class="wrap">
+    <h2>Comece a lucrar com sua impressora hoje!</h2>
+    <p class="big">Imagine sua impressora trabalhando e cada peça que sai dela já tendo comprador!</p>
+    <p>E os pedidos chegando pela Shopee, pelo Mercado Livre e pelo WhatsApp de quem viu suas peças.</p>
+    <p>São mais de 97 mil arquivos STL prontos pra imprimir e vender, sem perder horas procurando arquivo bom.</p>
+    <a class="btn" href="#oferta">Quero meu pack STL</a>
+    <p class="micro">Acesso imediato • Qualquer impressora 3D • Garantia de 7 dias</p>
+  </div>
+</section>
+
+<footer>VISION PRIME STL · Todos os direitos reservados</footer>
+
+<!-- 11. POP-UP DA ROLETA (abre ao clicar no Kit Básico) -->
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="mTitle">
+  <div class="box">
+    <button class="xbtn" id="mClose" type="button" aria-label="Fechar">×</button>
+    <div id="stSpin">
+      <div class="top" id="mTitle"><span aria-hidden="true">🎁</span> Gire a roleta e ganhe um presente especial!</div>
+      <div class="in">
+        <p class="small" style="margin:0 0 10px">Toque na roleta ou no botão abaixo pra girar.</p>
+        <div class="wheelbox"><span class="pin"></span><svg viewBox="0 0 300 300"><g id="wheel"></g><circle cx="150" cy="150" r="30" fill="#fff" stroke="#0A0A0A" stroke-width="3"/><text x="150" y="152" text-anchor="middle" dominant-baseline="central" font-size="32" aria-hidden="true">🎁</text></svg></div>
+        <button class="btn spin" id="spinBtn" type="button">Girar roleta</button>
+      </div>
+    </div>
+    <div class="won" id="stWon">
+      <div class="top">Você ganhou!</div>
+      <div class="in">
+        <p class="c" style="margin:0">Por mais <b class="red" data-roleta="extra">R$ 9,90</b> leve o <b style="color:var(--cta)">Kit Completo</b> e ganhe <b>todos os 10 bônus</b>.</p>
+        <span class="save">Você economiza <span data-roleta="eco">R$ 8,00</span></span>
+        <img class="kitimg" src="img/kit-completo.webp" alt="VISION PRIME STL Kit Completo" width="840" height="840" loading="lazy" decoding="async">
+        <ul class="chk" style="margin:6px 0"><li><b>+97.000 arquivos STL</b> (mais que o dobro do básico)</li></ul>
+        <div class="bonus"><i>BÔNUS 1</i>Veículos 3D profissionais</div>
+        <div class="bonus"><i>BÔNUS 2</i>Personagens heroicos</div>
+        <div class="bonus"><i>BÔNUS 3</i>Chaveiros personalizados</div>
+        <div class="bonus"><i>BÔNUS 4</i>Utensílios para casa</div>
+        <div class="bonus"><i>BÔNUS 5</i>Maleáveis e dobráveis</div>
+        <div class="bonus"><i>BÔNUS 6</i>Clássicos dos desenhos</div>
+        <div class="bonus"><i>BÔNUS 7</i>Máscaras em 3D</div>
+        <div class="bonus"><i>BÔNUS 8</i>Coleção Pokémon em 3D</div>
+        <div class="bonus"><i>BÔNUS 9</i>Brinquedos em 3D</div>
+        <div class="bonus"><i>BÔNUS 10</i>Modelos premium únicos</div>
+        <!-- botões presos na parte de baixo do pop-up: aparecem assim que ele abre, o texto rola por cima -->
+        <div class="acoes">
+          <a class="btn" data-go="checkoutRoleta" data-valor="roleta" href="#">Sim, quero o completo por <span data-roleta="preco">R$ 19,90</span></a>
+          <a class="nao" data-go="checkoutSimples" data-valor="simples" href="#">Não, obrigado. Quero só o Kit Básico por <span data-por="simples">R$ 10,00</span></a>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Foto ampliada"><img id="lbImg" alt=""></div>
+
+<script>
+{
+/* ======== CONFIGURAÇÃO: edite só aqui ======== */
+const CONFIG = {
+  minutosCronometro: 20,          // cronômetro de cada visitante (recomeça quando zera)
+  checkoutCompleto: 'https://tilimcheckout.com/checkout?p=11c0924e85ee869db5db879a77091e35', // Premium R$ 27,90 (mesmo da Vision Prime)
+  checkoutSimples:  'https://tilimcheckout.com/checkout?p=a97738ddcf961f6595f7be3085e0311d', // Básico R$ 10,00
+  checkoutRoleta:   'https://tilimcheckout.com/checkout?p=ef58bb1e413e2e30e23773f14bd88ad3', // Premium com desconto R$ 19,90
+  vslWistia: 'wi5u56pi7l',        // ID do vídeo na Wistia
+  precoCheioCompleto: '489,90',
+  precoCompleto:      '27,90',
+  precoCheioSimples:  '189,90',
+  precoSimples:       '10,00',
+  precoRoleta:        '19,90',
+  valoresBonus: ['35,90', '39,00', '25,90', '49,90', '59,90', '89,90', '69,90', '39,00', '39,00', '79,90'], // "vendido por" de cada bônus, na ordem
+  pixelId: ''                     // ID do Pixel da Meta, ex.: '1234567890'
+};
+/* ============================================= */
+
+const num = s => parseFloat(String(s).replace(/\./g,'').replace(',','.'));
+const brl = n => 'R$ ' + n.toFixed(2).replace('.',',');
+const $$ = (sel, f) => document.querySelectorAll(sel).forEach(f);
+
+/* preços, descontos e economias */
+const P = {
+  completo: { de: num(CONFIG.precoCheioCompleto), por: num(CONFIG.precoCompleto) },
+  simples:  { de: num(CONFIG.precoCheioSimples),  por: num(CONFIG.precoSimples) }
+};
+for (const k in P) {
+  const { de, por } = P[k];
+  $$(`[data-de="${k}"]`, e => e.textContent = brl(de));
+  $$(`[data-por="${k}"]`, e => e.textContent = brl(por));
+  $$(`[data-eco="${k}"]`, e => e.textContent = brl(de - por));
+  $$(`[data-pct="${k}"]`, e => e.textContent = Math.floor((de - por) / de * 100));
+}
+const roleta = num(CONFIG.precoRoleta);
+$$('[data-roleta="preco"]', e => e.textContent = brl(roleta));
+$$('[data-roleta="extra"]', e => e.textContent = brl(roleta - P.simples.por));
+$$('[data-roleta="eco"]', e => e.textContent = brl(P.completo.por - roleta));
+const VALORES = { completo: P.completo.por, simples: P.simples.por, roleta };
+
+/* valores dos bônus e total */
+const bv = CONFIG.valoresBonus.map(num);
+$$('[data-bv]', e => { const i = e.dataset.bv; e.textContent = brl(i === 'total' ? bv.reduce((a, b) => a + b, 0) : bv[+i]); });
+
+/* checkout com UTMs + evento do Pixel */
+const qs = location.search.slice(1);
+$$('[data-go]', a => {
+  let url = CONFIG[a.dataset.go];
+  if (qs && /^https?:/.test(url)) url += (url.includes('?') ? '&' : '?') + qs;
+  a.href = url;
+  a.addEventListener('click', () => { if (window.fbq) fbq('track', 'InitiateCheckout', { value: VALORES[a.dataset.valor], currency: 'BRL' }); });
+});
+
+/* Pixel da Meta */
+if (CONFIG.pixelId) {
+  !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+  fbq('init', CONFIG.pixelId); fbq('track', 'PageView');
+}
+
+/* VSL: scripts da Wistia entram na primeira interação; o player só entra no toque, por baixo da capa */
+(function(){
+  const facade = document.getElementById('vsl-facade'), target = document.getElementById('vsl-target');
+  if (!facade || !target || !CONFIG.vslWistia) return;
+  let carregou = false, tocando = false;
+  function carregar(){
+    if (carregou) return; carregou = true;
+    const s1 = document.createElement('script'); s1.src = 'https://fast.wistia.com/player.js'; s1.async = true; document.head.appendChild(s1);
+    const s2 = document.createElement('script'); s2.src = 'https://fast.wistia.com/embed/' + CONFIG.vslWistia + '.js'; s2.type = 'module'; s2.async = true; document.head.appendChild(s2);
+  }
+  function tocar(){
+    if (tocando) return; tocando = true; carregar();
+    target.innerHTML = '<wistia-player media-id="' + CONFIG.vslWistia + '" autoplay="true" seo="false" aspect="0.5625" playbar="false" small-play-button="false" volume-control="false" fullscreen-button="false" settings-control="false" wistia-logo="false"></wistia-player>';
+    facade.classList.add('is-hidden');
+    setTimeout(() => { facade.style.display = 'none'; }, 300);
+  }
+  facade.addEventListener('click', tocar);
+  ['touchstart','mousemove','scroll','keydown'].forEach(ev => window.addEventListener(ev, carregar, { once: true, passive: true }));
+})();
+
+/* cronômetro por visitante */
+const DUR = CONFIG.minutosCronometro * 60000, KEY = 'stl_fim_oferta';
+let fim = 0;
+try { fim = +localStorage.getItem(KEY) || 0; } catch (e) {}
+function novoCiclo(){ fim = Date.now() + DUR; try { localStorage.setItem(KEY, fim); } catch (e) {} }
+if (fim < Date.now() || fim - Date.now() > DUR) novoCiclo();
+const two = n => String(n).padStart(2,'0');
+function tick(){
+  let s = Math.ceil((fim - Date.now()) / 1000);
+  if (s <= 0) { novoCiclo(); s = DUR / 1000; }
+  const txt = two(Math.floor(s / 60)) + ':' + two(s % 60);
+  $$('.t', t => t.textContent = txt);
+}
+setInterval(tick, 1000); tick();
+
+/* carrossel "por dentro" */
+const car = document.getElementById('car'), dots = document.getElementById('dots');
+const nSlides = car.children.length;
+dots.innerHTML = Array.from({ length: nSlides }, (_, i) => `<button type="button" aria-label="Imagem ${i + 1}"></button>`).join('');
+const dotBtns = dots.querySelectorAll('button');
+const goSlide = i => car.scrollTo({ left: i * car.clientWidth, behavior: 'smooth' });
+dotBtns.forEach((b, i) => b.addEventListener('click', () => goSlide(i)));
+const carPrev = document.getElementById('carPrev'), carNext = document.getElementById('carNext');
+const slideAtual = () => Math.round(car.scrollLeft / car.clientWidth);
+function marca(){ const i = slideAtual(); dotBtns.forEach((b, j) => b.classList.toggle('on', i === j)); carPrev.disabled = i === 0; carNext.disabled = i === nSlides - 1; }
+carPrev.addEventListener('click', () => goSlide(Math.max(slideAtual() - 1, 0)));
+carNext.addEventListener('click', () => goSlide(Math.min(slideAtual() + 1, nSlides - 1)));
+car.addEventListener('scroll', marca, { passive: true }); marca();
+car.tabIndex = 0;
+car.addEventListener('keydown', e => {
+  const i = Math.round(car.scrollLeft / car.clientWidth);
+  if (e.key === 'ArrowRight') goSlide(Math.min(i + 1, nSlides - 1));
+  if (e.key === 'ArrowLeft') goSlide(Math.max(i - 1, 0));
+});
+
+/* setas dos depoimentos: passam um card por vez e marcam a bolinha */
+(function(){
+  const rail = document.getElementById('depRail'), pts = document.getElementById('depPts');
+  const prev = document.getElementById('depPrev'), next = document.getElementById('depNext');
+  if (!rail) return;
+  const cards = [...rail.children];
+  pts.innerHTML = cards.map(() => '<i></i>').join('');
+  const bol = [...pts.children];
+  const centro = el => { const b = el.getBoundingClientRect(); return b.left + b.width / 2; };
+  const atual = () => { const c = centro(rail); let m = 0, d = Infinity; cards.forEach((k, i) => { const dd = Math.abs(centro(k) - c); if (dd < d) { d = dd; m = i; } }); return m; };
+  const ir = i => { i = Math.max(0, Math.min(cards.length - 1, i)); rail.scrollBy({ left: centro(cards[i]) - centro(rail), behavior: 'smooth' }); };
+  const marca = () => { const i = atual(); bol.forEach((b, j) => b.classList.toggle('on', i === j)); prev.disabled = i === 0; next.disabled = i === cards.length - 1; };
+  prev.addEventListener('click', () => ir(atual() - 1));
+  next.addEventListener('click', () => ir(atual() + 1));
+  rail.addEventListener('scroll', marca, { passive: true });
+  window.addEventListener('resize', marca);
+  marca();
+})();
+
+/* foto ampliada */
+const lb = document.getElementById('lb'), lbImg = document.getElementById('lbImg');
+document.addEventListener('click', e => {
+  const img = e.target.closest('.rail img, .gal img');
+  if (img) { lbImg.src = img.src; lbImg.alt = img.alt; lb.classList.add('on'); }
+});
+lb.addEventListener('click', () => lb.classList.remove('on'));
+
+/* roleta: todas as fatias são prêmio; ela para no Kit Completo */
+const extra = brl(roleta - P.simples.por).replace('R$ ', '+R$ ');
+const slices = [['KIT COMPLETO', extra],['Veículos','3D'],['Chaveiros','geek'],['Máscaras','em 3D'],['KIT COMPLETO', extra],['Articulados','dobráveis'],['Pokémon','em 3D'],['Utensílios','pra casa']];
+const wheel = document.getElementById('wheel');
+const R = 142, cx = 150, cy = 150, step = 360 / slices.length;
+const pt = a => [cx + R * Math.cos(a * Math.PI / 180), cy + R * Math.sin(a * Math.PI / 180)];
+wheel.innerHTML = `<circle cx="150" cy="150" r="148" fill="#0A0A0A"/>` + slices.map(([l1, l2], i) => {
+  const a0 = -90 + i * step, a1 = a0 + step, mid = a0 + step / 2;
+  const [x0, y0] = pt(a0), [x1, y1] = pt(a1);
+  const txt = `var(${i % 2 ? '--wheel-a-ink' : '--wheel-b-ink'})`;
+  return `<path d="M150 150 L${x0} ${y0} A${R} ${R} 0 0 1 ${x1} ${y1}Z" style="fill:var(${i % 2 ? '--wheel-a' : '--wheel-b'});stroke:var(--card)" stroke-width="2"/>
+    <g transform="rotate(${mid} 150 150)"><text x="238" y="147" text-anchor="middle" style="fill:${txt}" font-family="Inter,sans-serif" font-weight="900" font-size="10">${l1}</text><text x="238" y="160" text-anchor="middle" style="fill:${txt}" font-family="Inter,sans-serif" font-weight="900" font-size="10">${l2}</text></g>`;
+}).join('');
+
+const modal = document.getElementById('modal'), stSpin = document.getElementById('stSpin'), stWon = document.getElementById('stWon');
+let spun = false, lastFocus = null;
+function openModal(){ lastFocus = document.activeElement; modal.classList.add('on'); document.body.style.overflow = 'hidden'; document.getElementById('spinBtn').focus(); }
+function closeModal(){ modal.classList.remove('on'); document.body.style.overflow = ''; if (lastFocus) lastFocus.focus(); }
+function showWon(){ stSpin.hidden = true; stWon.classList.add('on'); modal.querySelector('.box').scrollTop = 0; }
+function spin(){
+  if (spun) return; spun = true;
+  wheel.style.transform = `rotate(${360 * 5 - step / 2}deg)`;
+  let done = false; const fin = () => { if (!done) { done = true; setTimeout(showWon, 350); } };
+  wheel.addEventListener('transitionend', fin, { once: true });
+  setTimeout(fin, 4700);
+}
+document.getElementById('btnSimples').addEventListener('click', openModal);
+document.getElementById('spinBtn').addEventListener('click', spin);
+wheel.addEventListener('click', spin);
+document.getElementById('mClose').addEventListener('click', closeModal);
+modal.addEventListener('click', e => { if (e.target === modal) closeModal(); });
+document.addEventListener('keydown', e => {
+  if (e.key !== 'Escape') return;
+  if (lb.classList.contains('on')) lb.classList.remove('on');
+  else if (modal.classList.contains('on')) closeModal();
+});
+}
+</script>
+</body>
+</html>
